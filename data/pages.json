@@ -1,44 +1,44 @@
 {
- "updated": "2026-11-29T22:48:17+00:00",
+ "updated": "2026-12-01T05:12:14+00:00",
  "total": 290,
  "ok": 290,
  "failing": [],
- "median_ms": 168,
+ "median_ms": 22,
  "slowest": [
   {
-   "url": "https://krunalkumar.dpdns.org/labs/rent-vs-buy",
-   "path": "/labs/rent-vs-buy",
+   "url": "https://krunalkumar.dpdns.org/blog/how-cybercrime-cases-are-solved",
+   "path": "/blog/how-cybercrime-cases-are-solved",
    "ok": true,
    "code": 200,
-   "ms": 347
+   "ms": 208
   },
   {
-   "url": "https://krunalkumar.dpdns.org/blog/automating-email-replies-with-n8n",
-   "path": "/blog/automating-email-replies-with-n8n",
+   "url": "https://krunalkumar.dpdns.org/blog/smart-feedback-how-to-give-and-receive-it",
+   "path": "/blog/smart-feedback-how-to-give-and-receive-it",
    "ok": true,
    "code": 200,
-   "ms": 336
+   "ms": 206
   },
   {
-   "url": "https://krunalkumar.dpdns.org/games/gomoku",
-   "path": "/games/gomoku",
+   "url": "https://krunalkumar.dpdns.org/labs/qr-payloads",
+   "path": "/labs/qr-payloads",
    "ok": true,
    "code": 200,
-   "ms": 326
+   "ms": 189
   },
   {
-   "url": "https://krunalkumar.dpdns.org/blog/which-ai-tool-for-which-job",
-   "path": "/blog/which-ai-tool-for-which-job",
+   "url": "https://krunalkumar.dpdns.org/games/aim-trainer",
+   "path": "/games/aim-trainer",
    "ok": true,
    "code": 200,
-   "ms": 317
+   "ms": 187
   },
   {
-   "url": "https://krunalkumar.dpdns.org/blog/what-running-internship-cohorts-taught-me-about-mentorship",
-   "path": "/blog/what-running-internship-cohorts-taught-me-about-mentorship",
+   "url": "https://krunalkumar.dpdns.org/labs/image-tools",
+   "path": "/labs/image-tools",
    "ok": true,
    "code": 200,
-   "ms": 316
+   "ms": 177
   }
  ],
  "sections": [
@@ -46,139 +46,139 @@
    "section": "labs",
    "total": 118,
    "ok": 118,
-   "median_ms": 169
+   "median_ms": 21
   },
   {
    "section": "games",
    "total": 92,
    "ok": 92,
-   "median_ms": 162
+   "median_ms": 20
   },
   {
    "section": "blog",
    "total": 60,
    "ok": 60,
-   "median_ms": 183
+   "median_ms": 33
   },
   {
    "section": "home",
    "total": 1,
    "ok": 1,
-   "median_ms": 54
+   "median_ms": 57
   },
   {
    "section": "about",
    "total": 1,
    "ok": 1,
-   "median_ms": 87
+   "median_ms": 53
   },
   {
    "section": "services",
    "total": 1,
    "ok": 1,
-   "median_ms": 36
+   "median_ms": 77
   },
   {
    "section": "project-planner",
    "total": 1,
    "ok": 1,
-   "median_ms": 166
+   "median_ms": 59
   },
   {
    "section": "projects",
    "total": 1,
    "ok": 1,
-   "median_ms": 49
+   "median_ms": 78
   },
   {
    "section": "research",
    "total": 1,
    "ok": 1,
-   "median_ms": 38
+   "median_ms": 69
   },
   {
    "section": "client-reviews",
    "total": 1,
    "ok": 1,
-   "median_ms": 38
+   "median_ms": 126
   },
   {
    "section": "internships",
    "total": 1,
    "ok": 1,
-   "median_ms": 37
+   "median_ms": 25
   },
   {
    "section": "contact",
    "total": 1,
    "ok": 1,
-   "median_ms": 38
+   "median_ms": 23
   },
   {
    "section": "verify",
    "total": 1,
    "ok": 1,
-   "median_ms": 39
+   "median_ms": 17
   },
   {
    "section": "privacy",
    "total": 1,
    "ok": 1,
-   "median_ms": 46
+   "median_ms": 30
   },
   {
    "section": "terms",
    "total": 1,
    "ok": 1,
-   "median_ms": 161
+   "median_ms": 20
   },
   {
    "section": "refund",
    "total": 1,
    "ok": 1,
-   "median_ms": 44
+   "median_ms": 17
   },
   {
    "section": "llms.txt",
    "total": 1,
    "ok": 1,
-   "median_ms": 52
+   "median_ms": 29
   },
   {
    "section": "llms-full.txt",
    "total": 1,
    "ok": 1,
-   "median_ms": 208
+   "median_ms": 19
   },
   {
    "section": "party",
    "total": 1,
    "ok": 1,
-   "median_ms": 144
+   "median_ms": 21
   },
   {
    "section": "glossary",
    "total": 1,
    "ok": 1,
-   "median_ms": 230
+   "median_ms": 19
   },
   {
    "section": "colophon",
    "total": 1,
    "ok": 1,
-   "median_ms": 143
+   "median_ms": 25
   },
   {
    "section": "changelog",
    "total": 1,
    "ok": 1,
-   "median_ms": 177
+   "median_ms": 23
   },
   {
    "section": "buddha",
    "total": 1,
    "ok": 1,
-   "median_ms": 168
+   "median_ms": 19
   }
  ]
 }
