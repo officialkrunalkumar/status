@@ -1,44 +1,44 @@
 {
- "updated": "2026-12-06T17:26:57+00:00",
+ "updated": "2026-12-07T16:20:22+00:00",
  "total": 290,
  "ok": 290,
  "failing": [],
- "median_ms": 178,
+ "median_ms": 157,
  "slowest": [
   {
-   "url": "https://krunalkumar.dpdns.org/labs/ruby",
-   "path": "/labs/ruby",
+   "url": "https://krunalkumar.dpdns.org/labs/osint-self-check",
+   "path": "/labs/osint-self-check",
    "ok": true,
    "code": 200,
-   "ms": 351
+   "ms": 482
   },
   {
-   "url": "https://krunalkumar.dpdns.org/blog/how-to-succeed-in-software-development",
-   "path": "/blog/how-to-succeed-in-software-development",
+   "url": "https://krunalkumar.dpdns.org/labs/passkeys",
+   "path": "/labs/passkeys",
    "ok": true,
    "code": 200,
-   "ms": 338
+   "ms": 469
   },
   {
-   "url": "https://krunalkumar.dpdns.org/games/trek",
-   "path": "/games/trek",
+   "url": "https://krunalkumar.dpdns.org/labs/pdf-tools",
+   "path": "/labs/pdf-tools",
    "ok": true,
    "code": 200,
-   "ms": 337
+   "ms": 468
   },
   {
-   "url": "https://krunalkumar.dpdns.org/games/asciijump",
-   "path": "/games/asciijump",
+   "url": "https://krunalkumar.dpdns.org/labs/periodic-table",
+   "path": "/labs/periodic-table",
    "ok": true,
    "code": 200,
-   "ms": 327
+   "ms": 417
   },
   {
-   "url": "https://krunalkumar.dpdns.org/blog/reading-a-data-breach-notification",
-   "path": "/blog/reading-a-data-breach-notification",
+   "url": "https://krunalkumar.dpdns.org/labs/phishing-dissector",
+   "path": "/labs/phishing-dissector",
    "ok": true,
    "code": 200,
-   "ms": 320
+   "ms": 384
   }
  ],
  "sections": [
@@ -46,139 +46,139 @@
    "section": "labs",
    "total": 118,
    "ok": 118,
-   "median_ms": 179
+   "median_ms": 155
   },
   {
    "section": "games",
    "total": 92,
    "ok": 92,
-   "median_ms": 176
+   "median_ms": 149
   },
   {
    "section": "blog",
    "total": 60,
    "ok": 60,
-   "median_ms": 202
+   "median_ms": 171
   },
   {
    "section": "home",
    "total": 1,
    "ok": 1,
-   "median_ms": 87
+   "median_ms": 209
   },
   {
    "section": "about",
    "total": 1,
    "ok": 1,
-   "median_ms": 56
+   "median_ms": 208
   },
   {
    "section": "services",
    "total": 1,
    "ok": 1,
-   "median_ms": 104
+   "median_ms": 186
   },
   {
    "section": "project-planner",
    "total": 1,
    "ok": 1,
-   "median_ms": 169
+   "median_ms": 294
   },
   {
    "section": "projects",
    "total": 1,
    "ok": 1,
-   "median_ms": 57
+   "median_ms": 179
   },
   {
    "section": "research",
    "total": 1,
    "ok": 1,
-   "median_ms": 50
+   "median_ms": 181
   },
   {
    "section": "client-reviews",
    "total": 1,
    "ok": 1,
-   "median_ms": 131
+   "median_ms": 168
   },
   {
    "section": "internships",
    "total": 1,
    "ok": 1,
-   "median_ms": 101
+   "median_ms": 150
   },
   {
    "section": "contact",
    "total": 1,
    "ok": 1,
-   "median_ms": 49
+   "median_ms": 148
   },
   {
    "section": "verify",
    "total": 1,
    "ok": 1,
-   "median_ms": 52
+   "median_ms": 86
   },
   {
    "section": "privacy",
    "total": 1,
    "ok": 1,
-   "median_ms": 117
+   "median_ms": 124
   },
   {
    "section": "terms",
    "total": 1,
    "ok": 1,
-   "median_ms": 126
+   "median_ms": 130
   },
   {
    "section": "refund",
    "total": 1,
    "ok": 1,
-   "median_ms": 85
+   "median_ms": 126
   },
   {
    "section": "llms.txt",
    "total": 1,
    "ok": 1,
-   "median_ms": 108
+   "median_ms": 98
   },
   {
    "section": "llms-full.txt",
    "total": 1,
    "ok": 1,
-   "median_ms": 226
+   "median_ms": 85
   },
   {
    "section": "party",
    "total": 1,
    "ok": 1,
-   "median_ms": 178
+   "median_ms": 177
   },
   {
    "section": "glossary",
    "total": 1,
    "ok": 1,
-   "median_ms": 49
+   "median_ms": 166
   },
   {
    "section": "colophon",
    "total": 1,
    "ok": 1,
-   "median_ms": 169
+   "median_ms": 172
   },
   {
    "section": "changelog",
    "total": 1,
    "ok": 1,
-   "median_ms": 205
+   "median_ms": 194
   },
   {
    "section": "buddha",
    "total": 1,
    "ok": 1,
-   "median_ms": 49
+   "median_ms": 187
   }
  ]
 }
