@@ -1,44 +1,44 @@
 {
- "updated": "2026-12-07T16:20:22+00:00",
+ "updated": "2026-12-08T16:55:27+00:00",
  "total": 290,
  "ok": 290,
  "failing": [],
- "median_ms": 157,
+ "median_ms": 238,
  "slowest": [
+  {
+   "url": "https://krunalkumar.dpdns.org/labs/perl",
+   "path": "/labs/perl",
+   "ok": true,
+   "code": 200,
+   "ms": 626
+  },
+  {
+   "url": "https://krunalkumar.dpdns.org/terms",
+   "path": "/terms",
+   "ok": true,
+   "code": 200,
+   "ms": 499
+  },
+  {
+   "url": "https://krunalkumar.dpdns.org/blog/what-consent-actually-means-under-dpdp",
+   "path": "/blog/what-consent-actually-means-under-dpdp",
+   "ok": true,
+   "code": 200,
+   "ms": 454
+  },
   {
    "url": "https://krunalkumar.dpdns.org/labs/osint-self-check",
    "path": "/labs/osint-self-check",
    "ok": true,
    "code": 200,
-   "ms": 482
+   "ms": 446
   },
   {
-   "url": "https://krunalkumar.dpdns.org/labs/passkeys",
-   "path": "/labs/passkeys",
+   "url": "https://krunalkumar.dpdns.org/blog/surface-web-deep-web-and-dark-web",
+   "path": "/blog/surface-web-deep-web-and-dark-web",
    "ok": true,
    "code": 200,
-   "ms": 469
-  },
-  {
-   "url": "https://krunalkumar.dpdns.org/labs/pdf-tools",
-   "path": "/labs/pdf-tools",
-   "ok": true,
-   "code": 200,
-   "ms": 468
-  },
-  {
-   "url": "https://krunalkumar.dpdns.org/labs/periodic-table",
-   "path": "/labs/periodic-table",
-   "ok": true,
-   "code": 200,
-   "ms": 417
-  },
-  {
-   "url": "https://krunalkumar.dpdns.org/labs/phishing-dissector",
-   "path": "/labs/phishing-dissector",
-   "ok": true,
-   "code": 200,
-   "ms": 384
+   "ms": 418
   }
  ],
  "sections": [
@@ -46,139 +46,139 @@
    "section": "labs",
    "total": 118,
    "ok": 118,
-   "median_ms": 155
+   "median_ms": 238
   },
   {
    "section": "games",
    "total": 92,
    "ok": 92,
-   "median_ms": 149
+   "median_ms": 231
   },
   {
    "section": "blog",
    "total": 60,
    "ok": 60,
-   "median_ms": 171
+   "median_ms": 259
   },
   {
    "section": "home",
    "total": 1,
    "ok": 1,
-   "median_ms": 209
+   "median_ms": 127
   },
   {
    "section": "about",
    "total": 1,
    "ok": 1,
-   "median_ms": 208
+   "median_ms": 136
   },
   {
    "section": "services",
    "total": 1,
    "ok": 1,
-   "median_ms": 186
+   "median_ms": 123
   },
   {
    "section": "project-planner",
    "total": 1,
    "ok": 1,
-   "median_ms": 294
+   "median_ms": 257
   },
   {
    "section": "projects",
    "total": 1,
    "ok": 1,
-   "median_ms": 179
+   "median_ms": 132
   },
   {
    "section": "research",
    "total": 1,
    "ok": 1,
-   "median_ms": 181
+   "median_ms": 140
   },
   {
    "section": "client-reviews",
    "total": 1,
    "ok": 1,
-   "median_ms": 168
+   "median_ms": 134
   },
   {
    "section": "internships",
    "total": 1,
    "ok": 1,
-   "median_ms": 150
+   "median_ms": 124
   },
   {
    "section": "contact",
    "total": 1,
    "ok": 1,
-   "median_ms": 148
+   "median_ms": 127
   },
   {
    "section": "verify",
    "total": 1,
    "ok": 1,
-   "median_ms": 86
+   "median_ms": 117
   },
   {
    "section": "privacy",
    "total": 1,
    "ok": 1,
-   "median_ms": 124
+   "median_ms": 394
   },
   {
    "section": "terms",
    "total": 1,
    "ok": 1,
-   "median_ms": 130
+   "median_ms": 499
   },
   {
    "section": "refund",
    "total": 1,
    "ok": 1,
-   "median_ms": 126
+   "median_ms": 382
   },
   {
    "section": "llms.txt",
    "total": 1,
    "ok": 1,
-   "median_ms": 98
+   "median_ms": 237
   },
   {
    "section": "llms-full.txt",
    "total": 1,
    "ok": 1,
-   "median_ms": 85
+   "median_ms": 392
   },
   {
    "section": "party",
    "total": 1,
    "ok": 1,
-   "median_ms": 177
+   "median_ms": 257
   },
   {
    "section": "glossary",
    "total": 1,
    "ok": 1,
-   "median_ms": 166
+   "median_ms": 295
   },
   {
    "section": "colophon",
    "total": 1,
    "ok": 1,
-   "median_ms": 172
+   "median_ms": 253
   },
   {
    "section": "changelog",
    "total": 1,
    "ok": 1,
-   "median_ms": 194
+   "median_ms": 305
   },
   {
    "section": "buddha",
    "total": 1,
    "ok": 1,
-   "median_ms": 187
+   "median_ms": 288
   }
  ]
 }
