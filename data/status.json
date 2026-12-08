@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T16:20:22+00:00",
- "overall": "degraded",
+ "updated": "2026-12-08T03:56:32+00:00",
+ "overall": "up",
  "site": "https://krunalkumar.dpdns.org",
  "maintenance": false,
  "groups": [
@@ -35,11 +35,9 @@
  ],
  "summary": {
   "total": 36,
-  "ok": 35,
-  "failing": [
-   "www"
-  ],
-  "worst": "minor",
+  "ok": 36,
+  "failing": [],
+  "worst": null,
   "maintenance": false
  },
  "checks": {
@@ -50,7 +48,7 @@
    "sev": "critical",
    "ok": true,
    "code": 200,
-   "ms": 311,
+   "ms": 253,
    "note": null,
    "location": null
   },
@@ -61,7 +59,7 @@
    "sev": "major",
    "ok": true,
    "code": 200,
-   "ms": 354,
+   "ms": 260,
    "note": null,
    "location": null
   },
@@ -72,7 +70,7 @@
    "sev": "major",
    "ok": true,
    "code": 200,
-   "ms": 340,
+   "ms": 264,
    "note": null,
    "location": null
   },
@@ -83,7 +81,7 @@
    "sev": "major",
    "ok": true,
    "code": 200,
-   "ms": 321,
+   "ms": 338,
    "note": null,
    "location": null
   },
@@ -94,7 +92,7 @@
    "sev": "major",
    "ok": true,
    "code": 200,
-   "ms": 311,
+   "ms": 309,
    "note": null,
    "location": null
   },
@@ -105,7 +103,7 @@
    "sev": "major",
    "ok": true,
    "code": 200,
-   "ms": 390,
+   "ms": 290,
    "note": null,
    "location": null
   },
@@ -116,7 +114,7 @@
    "sev": "major",
    "ok": true,
    "code": 200,
-   "ms": 316,
+   "ms": 262,
    "note": null,
    "location": null
   },
@@ -127,7 +125,7 @@
    "sev": "major",
    "ok": true,
    "code": 200,
-   "ms": 277,
+   "ms": 260,
    "note": null,
    "location": null
   },
@@ -138,7 +136,7 @@
    "sev": "major",
    "ok": true,
    "code": 200,
-   "ms": 267,
+   "ms": 191,
    "note": null,
    "location": null
   },
@@ -149,7 +147,7 @@
    "sev": "major",
    "ok": true,
    "code": 200,
-   "ms": 280,
+   "ms": 189,
    "note": null,
    "location": null
   },
@@ -160,7 +158,7 @@
    "sev": "major",
    "ok": true,
    "code": 200,
-   "ms": 270,
+   "ms": 231,
    "note": null,
    "location": null
   },
@@ -171,7 +169,7 @@
    "sev": "major",
    "ok": true,
    "code": 200,
-   "ms": 342,
+   "ms": 188,
    "note": null,
    "location": null
   },
@@ -182,7 +180,7 @@
    "sev": "major",
    "ok": true,
    "code": 200,
-   "ms": 251,
+   "ms": 227,
    "note": null,
    "location": null
   },
@@ -193,7 +191,7 @@
    "sev": "major",
    "ok": true,
    "code": 200,
-   "ms": 270,
+   "ms": 150,
    "note": null,
    "location": null
   },
@@ -204,7 +202,7 @@
    "sev": "major",
    "ok": true,
    "code": 200,
-   "ms": 207,
+   "ms": 139,
    "note": null,
    "location": null
   },
@@ -215,7 +213,7 @@
    "sev": "major",
    "ok": true,
    "code": 200,
-   "ms": 206,
+   "ms": 198,
    "note": null,
    "location": null
   },
@@ -226,7 +224,7 @@
    "sev": "major",
    "ok": true,
    "code": 200,
-   "ms": 225,
+   "ms": 218,
    "note": null,
    "location": null
   },
@@ -237,7 +235,7 @@
    "sev": "major",
    "ok": true,
    "code": 200,
-   "ms": 211,
+   "ms": 214,
    "note": null,
    "location": null
   },
@@ -248,7 +246,7 @@
    "sev": "minor",
    "ok": true,
    "code": 200,
-   "ms": 195,
+   "ms": 218,
    "note": null,
    "location": null
   },
@@ -259,7 +257,7 @@
    "sev": "minor",
    "ok": true,
    "code": 200,
-   "ms": 274,
+   "ms": 233,
    "note": null,
    "location": null
   },
@@ -270,7 +268,7 @@
    "sev": "minor",
    "ok": true,
    "code": 200,
-   "ms": 243,
+   "ms": 185,
    "note": null,
    "location": null
   },
@@ -281,7 +279,7 @@
    "sev": "minor",
    "ok": true,
    "code": 200,
-   "ms": 207,
+   "ms": 165,
    "note": null,
    "location": null
   },
@@ -292,7 +290,7 @@
    "sev": "minor",
    "ok": true,
    "code": 200,
-   "ms": 253,
+   "ms": 146,
    "note": null,
    "location": null
   },
@@ -303,7 +301,7 @@
    "sev": "minor",
    "ok": true,
    "code": 200,
-   "ms": 90,
+   "ms": 99,
    "note": null,
    "location": null
   },
@@ -314,7 +312,7 @@
    "sev": "minor",
    "ok": true,
    "code": 200,
-   "ms": 254,
+   "ms": 96,
    "note": null,
    "location": null
   },
@@ -325,7 +323,7 @@
    "sev": "major",
    "ok": true,
    "code": 200,
-   "ms": 211,
+   "ms": 124,
    "note": null,
    "location": null
   },
@@ -336,7 +334,7 @@
    "sev": "major",
    "ok": true,
    "code": 200,
-   "ms": 187,
+   "ms": 86,
    "note": null,
    "location": null
   },
@@ -347,7 +345,7 @@
    "sev": "major",
    "ok": true,
    "code": 200,
-   "ms": 296,
+   "ms": 237,
    "note": null,
    "location": null
   },
@@ -358,7 +356,7 @@
    "sev": "major",
    "ok": true,
    "code": 200,
-   "ms": 273,
+   "ms": 229,
    "note": null,
    "location": null
   },
@@ -369,7 +367,7 @@
    "sev": "minor",
    "ok": true,
    "code": 200,
-   "ms": 245,
+   "ms": 194,
    "note": null,
    "location": null
   },
@@ -380,7 +378,7 @@
    "sev": "major",
    "ok": true,
    "code": 200,
-   "ms": 110,
+   "ms": 202,
    "note": null,
    "location": null
   },
@@ -391,7 +389,7 @@
    "sev": "minor",
    "ok": true,
    "code": 200,
-   "ms": 241,
+   "ms": 191,
    "note": null,
    "location": null
   },
@@ -402,7 +400,7 @@
    "sev": "major",
    "ok": true,
    "code": 308,
-   "ms": 135,
+   "ms": 152,
    "note": null,
    "location": "https://krunalkumar.dpdns.org/"
   },
@@ -411,11 +409,11 @@
    "group": "infra",
    "url": "https://www.krunalkumar.dpdns.org/",
    "sev": "minor",
-   "ok": false,
-   "code": null,
-   "ms": 333,
-   "note": "URLError",
-   "location": null
+   "ok": true,
+   "code": 308,
+   "ms": 272,
+   "note": null,
+   "location": "https://krunalkumar.dpdns.org/"
   },
   "https": {
    "label": "HTTP \u2192 HTTPS redirect",
@@ -424,7 +422,7 @@
    "sev": "minor",
    "ok": true,
    "code": 308,
-   "ms": 53,
+   "ms": 60,
    "note": null,
    "location": "https://krunalkumar.dpdns.org/"
   },
@@ -435,18 +433,18 @@
    "sev": "minor",
    "ok": true,
    "code": 404,
-   "ms": 147,
+   "ms": 99,
    "note": null,
    "location": null
   }
  },
  "cert": {
-  "days_left": 87,
+  "days_left": 86,
   "expires": "2027-03-04",
   "issuer": "Let's Encrypt"
  },
  "dns": {
-  "ms": 161,
+  "ms": 102,
   "addresses": [
    "216.198.79.1"
   ]
@@ -473,9 +471,9 @@
   "d90": 100.0
  },
  "response": {
-  "p50": 311,
-  "p95": 457,
-  "n": 4
+  "p50": 253,
+  "p95": 311,
+  "n": 3
  },
- "open_incident": true
+ "open_incident": false
 }
