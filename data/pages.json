@@ -1,44 +1,44 @@
 {
- "updated": "2026-12-12T04:23:48+00:00",
+ "updated": "2026-12-13T08:27:37+00:00",
  "total": 290,
  "ok": 290,
  "failing": [],
- "median_ms": 23,
+ "median_ms": 155,
  "slowest": [
   {
-   "url": "https://krunalkumar.dpdns.org/refund",
-   "path": "/refund",
+   "url": "https://krunalkumar.dpdns.org/blog/upi-fraud-how-the-money-actually-leaves",
+   "path": "/blog/upi-fraud-how-the-money-actually-leaves",
    "ok": true,
    "code": 200,
-   "ms": 446
+   "ms": 363
   },
   {
-   "url": "https://krunalkumar.dpdns.org/llms-full.txt",
-   "path": "/llms-full.txt",
+   "url": "https://krunalkumar.dpdns.org/blog/how-i-vibe-coded-my-website",
+   "path": "/blog/how-i-vibe-coded-my-website",
    "ok": true,
    "code": 200,
-   "ms": 345
+   "ms": 361
   },
   {
-   "url": "https://krunalkumar.dpdns.org/terms",
-   "path": "/terms",
+   "url": "https://krunalkumar.dpdns.org/blog/india-it-act-explained",
+   "path": "/blog/india-it-act-explained",
    "ok": true,
    "code": 200,
-   "ms": 342
+   "ms": 324
   },
   {
-   "url": "https://krunalkumar.dpdns.org/labs",
-   "path": "/labs",
+   "url": "https://krunalkumar.dpdns.org/games/asciijump",
+   "path": "/games/asciijump",
    "ok": true,
    "code": 200,
-   "ms": 337
+   "ms": 307
   },
   {
-   "url": "https://krunalkumar.dpdns.org/llms.txt",
-   "path": "/llms.txt",
+   "url": "https://krunalkumar.dpdns.org/labs/concurrency",
+   "path": "/labs/concurrency",
    "ok": true,
    "code": 200,
-   "ms": 332
+   "ms": 307
   }
  ],
  "sections": [
@@ -46,139 +46,139 @@
    "section": "labs",
    "total": 118,
    "ok": 118,
-   "median_ms": 23
+   "median_ms": 136
   },
   {
    "section": "games",
    "total": 92,
    "ok": 92,
-   "median_ms": 22
+   "median_ms": 154
   },
   {
    "section": "blog",
    "total": 60,
    "ok": 60,
-   "median_ms": 24
+   "median_ms": 177
   },
   {
    "section": "home",
    "total": 1,
    "ok": 1,
-   "median_ms": 63
+   "median_ms": 154
   },
   {
    "section": "about",
    "total": 1,
    "ok": 1,
-   "median_ms": 20
+   "median_ms": 152
   },
   {
    "section": "services",
    "total": 1,
    "ok": 1,
-   "median_ms": 20
+   "median_ms": 164
   },
   {
    "section": "project-planner",
    "total": 1,
    "ok": 1,
-   "median_ms": 25
+   "median_ms": 222
   },
   {
    "section": "projects",
    "total": 1,
    "ok": 1,
-   "median_ms": 22
+   "median_ms": 156
   },
   {
    "section": "research",
    "total": 1,
    "ok": 1,
-   "median_ms": 25
+   "median_ms": 154
   },
   {
    "section": "client-reviews",
    "total": 1,
    "ok": 1,
-   "median_ms": 47
+   "median_ms": 128
   },
   {
    "section": "internships",
    "total": 1,
    "ok": 1,
-   "median_ms": 46
+   "median_ms": 299
   },
   {
    "section": "contact",
    "total": 1,
    "ok": 1,
-   "median_ms": 41
+   "median_ms": 289
   },
   {
    "section": "verify",
    "total": 1,
    "ok": 1,
-   "median_ms": 44
+   "median_ms": 272
   },
   {
    "section": "privacy",
    "total": 1,
    "ok": 1,
-   "median_ms": 37
+   "median_ms": 271
   },
   {
    "section": "terms",
    "total": 1,
    "ok": 1,
-   "median_ms": 342
+   "median_ms": 238
   },
   {
    "section": "refund",
    "total": 1,
    "ok": 1,
-   "median_ms": 446
+   "median_ms": 222
   },
   {
    "section": "llms.txt",
    "total": 1,
    "ok": 1,
-   "median_ms": 332
+   "median_ms": 225
   },
   {
    "section": "llms-full.txt",
    "total": 1,
    "ok": 1,
-   "median_ms": 345
+   "median_ms": 263
   },
   {
    "section": "party",
    "total": 1,
    "ok": 1,
-   "median_ms": 160
+   "median_ms": 131
   },
   {
    "section": "glossary",
    "total": 1,
    "ok": 1,
-   "median_ms": 24
+   "median_ms": 125
   },
   {
    "section": "colophon",
    "total": 1,
    "ok": 1,
-   "median_ms": 22
+   "median_ms": 154
   },
   {
    "section": "changelog",
    "total": 1,
    "ok": 1,
-   "median_ms": 31
+   "median_ms": 126
   },
   {
    "section": "buddha",
    "total": 1,
    "ok": 1,
-   "median_ms": 25
+   "median_ms": 184
   }
  ]
 }
