@@ -1,44 +1,44 @@
 {
- "updated": "2026-12-16T15:56:38+00:00",
+ "updated": "2026-12-17T16:25:51+00:00",
  "total": 290,
  "ok": 290,
  "failing": [],
- "median_ms": 117,
+ "median_ms": 125,
  "slowest": [
   {
-   "url": "https://krunalkumar.dpdns.org/blog/what-a-marriage-biodata-leaks",
-   "path": "/blog/what-a-marriage-biodata-leaks",
+   "url": "https://krunalkumar.dpdns.org/blog/how-to-succeed-in-software-development",
+   "path": "/blog/how-to-succeed-in-software-development",
    "ok": true,
    "code": 200,
-   "ms": 374
+   "ms": 511
   },
   {
-   "url": "https://krunalkumar.dpdns.org/labs/python",
-   "path": "/labs/python",
+   "url": "https://krunalkumar.dpdns.org/labs/encoding",
+   "path": "/labs/encoding",
    "ok": true,
    "code": 200,
-   "ms": 368
+   "ms": 511
   },
   {
-   "url": "https://krunalkumar.dpdns.org/labs/shader-playground",
-   "path": "/labs/shader-playground",
+   "url": "https://krunalkumar.dpdns.org/games/cyber-hygiene",
+   "path": "/games/cyber-hygiene",
    "ok": true,
    "code": 200,
-   "ms": 311
+   "ms": 484
   },
   {
-   "url": "https://krunalkumar.dpdns.org/labs/archive-inspector",
-   "path": "/labs/archive-inspector",
+   "url": "https://krunalkumar.dpdns.org/blog/which-ai-tool-for-which-job",
+   "path": "/blog/which-ai-tool-for-which-job",
    "ok": true,
    "code": 200,
-   "ms": 306
+   "ms": 438
   },
   {
-   "url": "https://krunalkumar.dpdns.org/labs/typing",
-   "path": "/labs/typing",
+   "url": "https://krunalkumar.dpdns.org/labs/certificate-forge",
+   "path": "/labs/certificate-forge",
    "ok": true,
    "code": 200,
-   "ms": 301
+   "ms": 432
   }
  ],
  "sections": [
@@ -46,139 +46,139 @@
    "section": "labs",
    "total": 118,
    "ok": 118,
-   "median_ms": 141
+   "median_ms": 138
   },
   {
    "section": "games",
    "total": 92,
    "ok": 92,
-   "median_ms": 109
+   "median_ms": 113
   },
   {
    "section": "blog",
    "total": 60,
    "ok": 60,
-   "median_ms": 136
+   "median_ms": 122
   },
   {
    "section": "home",
    "total": 1,
    "ok": 1,
-   "median_ms": 206
+   "median_ms": 269
   },
   {
    "section": "about",
    "total": 1,
    "ok": 1,
-   "median_ms": 186
+   "median_ms": 293
   },
   {
    "section": "services",
    "total": 1,
    "ok": 1,
-   "median_ms": 179
+   "median_ms": 275
   },
   {
    "section": "project-planner",
    "total": 1,
    "ok": 1,
-   "median_ms": 194
+   "median_ms": 409
   },
   {
    "section": "projects",
    "total": 1,
    "ok": 1,
-   "median_ms": 172
+   "median_ms": 276
   },
   {
    "section": "research",
    "total": 1,
    "ok": 1,
-   "median_ms": 170
+   "median_ms": 277
   },
   {
    "section": "client-reviews",
    "total": 1,
    "ok": 1,
-   "median_ms": 113
+   "median_ms": 30
   },
   {
    "section": "internships",
    "total": 1,
    "ok": 1,
-   "median_ms": 105
+   "median_ms": 24
   },
   {
    "section": "contact",
    "total": 1,
    "ok": 1,
-   "median_ms": 99
+   "median_ms": 31
   },
   {
    "section": "verify",
    "total": 1,
    "ok": 1,
-   "median_ms": 109
+   "median_ms": 28
   },
   {
    "section": "privacy",
    "total": 1,
    "ok": 1,
-   "median_ms": 120
+   "median_ms": 221
   },
   {
    "section": "terms",
    "total": 1,
    "ok": 1,
-   "median_ms": 99
+   "median_ms": 194
   },
   {
    "section": "refund",
    "total": 1,
    "ok": 1,
-   "median_ms": 115
+   "median_ms": 217
   },
   {
    "section": "llms.txt",
    "total": 1,
    "ok": 1,
-   "median_ms": 114
+   "median_ms": 162
   },
   {
    "section": "llms-full.txt",
    "total": 1,
    "ok": 1,
-   "median_ms": 108
+   "median_ms": 180
   },
   {
    "section": "party",
    "total": 1,
    "ok": 1,
-   "median_ms": 161
+   "median_ms": 178
   },
   {
    "section": "glossary",
    "total": 1,
    "ok": 1,
-   "median_ms": 108
+   "median_ms": 121
   },
   {
    "section": "colophon",
    "total": 1,
    "ok": 1,
-   "median_ms": 94
+   "median_ms": 202
   },
   {
    "section": "changelog",
    "total": 1,
    "ok": 1,
-   "median_ms": 96
+   "median_ms": 196
   },
   {
    "section": "buddha",
    "total": 1,
    "ok": 1,
-   "median_ms": 113
+   "median_ms": 205
   }
  ]
 }
