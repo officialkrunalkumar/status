@@ -1,44 +1,44 @@
 {
- "updated": "2026-12-25T07:59:49+00:00",
+ "updated": "2026-12-26T07:08:41+00:00",
  "total": 290,
  "ok": 290,
  "failing": [],
- "median_ms": 152,
+ "median_ms": 143,
  "slowest": [
   {
-   "url": "https://krunalkumar.dpdns.org/games/phishing-or-not",
-   "path": "/games/phishing-or-not",
+   "url": "https://krunalkumar.dpdns.org/labs/phishing-dissector",
+   "path": "/labs/phishing-dissector",
    "ok": true,
    "code": 200,
-   "ms": 373
+   "ms": 349
   },
   {
-   "url": "https://krunalkumar.dpdns.org/labs/cookie-inspector",
-   "path": "/labs/cookie-inspector",
+   "url": "https://krunalkumar.dpdns.org/games/aafire",
+   "path": "/games/aafire",
    "ok": true,
    "code": 200,
-   "ms": 297
+   "ms": 329
   },
   {
-   "url": "https://krunalkumar.dpdns.org/labs/linux",
-   "path": "/labs/linux",
+   "url": "https://krunalkumar.dpdns.org/llms-full.txt",
+   "path": "/llms-full.txt",
    "ok": true,
    "code": 200,
-   "ms": 296
+   "ms": 313
   },
   {
-   "url": "https://krunalkumar.dpdns.org/labs/cap-theorem",
-   "path": "/labs/cap-theorem",
+   "url": "https://krunalkumar.dpdns.org/labs/url-inspector",
+   "path": "/labs/url-inspector",
    "ok": true,
    "code": 200,
-   "ms": 295
+   "ms": 288
   },
   {
-   "url": "https://krunalkumar.dpdns.org/labs/totp",
-   "path": "/labs/totp",
+   "url": "https://krunalkumar.dpdns.org/labs/saml-response",
+   "path": "/labs/saml-response",
    "ok": true,
    "code": 200,
-   "ms": 294
+   "ms": 275
   }
  ],
  "sections": [
@@ -46,139 +46,139 @@
    "section": "labs",
    "total": 118,
    "ok": 118,
-   "median_ms": 155
+   "median_ms": 145
   },
   {
    "section": "games",
    "total": 92,
    "ok": 92,
-   "median_ms": 154
+   "median_ms": 149
   },
   {
    "section": "blog",
    "total": 60,
    "ok": 60,
-   "median_ms": 62
+   "median_ms": 136
   },
   {
    "section": "home",
    "total": 1,
    "ok": 1,
-   "median_ms": 168
+   "median_ms": 196
   },
   {
    "section": "about",
    "total": 1,
    "ok": 1,
-   "median_ms": 60
+   "median_ms": 162
   },
   {
    "section": "services",
    "total": 1,
    "ok": 1,
-   "median_ms": 85
+   "median_ms": 175
   },
   {
    "section": "project-planner",
    "total": 1,
    "ok": 1,
-   "median_ms": 222
+   "median_ms": 155
   },
   {
    "section": "projects",
    "total": 1,
    "ok": 1,
-   "median_ms": 89
+   "median_ms": 160
   },
   {
    "section": "research",
    "total": 1,
    "ok": 1,
-   "median_ms": 57
+   "median_ms": 174
   },
   {
    "section": "client-reviews",
    "total": 1,
    "ok": 1,
-   "median_ms": 56
+   "median_ms": 148
   },
   {
    "section": "internships",
    "total": 1,
    "ok": 1,
-   "median_ms": 71
+   "median_ms": 148
   },
   {
    "section": "contact",
    "total": 1,
    "ok": 1,
-   "median_ms": 83
+   "median_ms": 132
   },
   {
    "section": "verify",
    "total": 1,
    "ok": 1,
-   "median_ms": 78
+   "median_ms": 153
   },
   {
    "section": "privacy",
    "total": 1,
    "ok": 1,
-   "median_ms": 227
+   "median_ms": 142
   },
   {
    "section": "terms",
    "total": 1,
    "ok": 1,
-   "median_ms": 234
+   "median_ms": 133
   },
   {
    "section": "refund",
    "total": 1,
    "ok": 1,
-   "median_ms": 208
+   "median_ms": 159
   },
   {
    "section": "llms.txt",
    "total": 1,
    "ok": 1,
-   "median_ms": 59
+   "median_ms": 134
   },
   {
    "section": "llms-full.txt",
    "total": 1,
    "ok": 1,
-   "median_ms": 153
+   "median_ms": 313
   },
   {
    "section": "party",
    "total": 1,
    "ok": 1,
-   "median_ms": 157
+   "median_ms": 159
   },
   {
    "section": "glossary",
    "total": 1,
    "ok": 1,
-   "median_ms": 156
+   "median_ms": 195
   },
   {
    "section": "colophon",
    "total": 1,
    "ok": 1,
-   "median_ms": 65
+   "median_ms": 77
   },
   {
    "section": "changelog",
    "total": 1,
    "ok": 1,
-   "median_ms": 160
+   "median_ms": 190
   },
   {
    "section": "buddha",
    "total": 1,
    "ok": 1,
-   "median_ms": 58
+   "median_ms": 110
   }
  ]
 }
