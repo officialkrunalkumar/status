@@ -1,44 +1,44 @@
 {
- "updated": "2026-12-26T07:08:41+00:00",
+ "updated": "2026-12-27T08:36:56+00:00",
  "total": 290,
  "ok": 290,
  "failing": [],
- "median_ms": 143,
+ "median_ms": 127,
  "slowest": [
   {
-   "url": "https://krunalkumar.dpdns.org/labs/phishing-dissector",
-   "path": "/labs/phishing-dissector",
+   "url": "https://krunalkumar.dpdns.org/blog/ai-driven-human-assisted",
+   "path": "/blog/ai-driven-human-assisted",
    "ok": true,
    "code": 200,
-   "ms": 349
+   "ms": 589
   },
   {
-   "url": "https://krunalkumar.dpdns.org/games/aafire",
-   "path": "/games/aafire",
+   "url": "https://krunalkumar.dpdns.org/blog/the-real-cost-of-a-manual-process",
+   "path": "/blog/the-real-cost-of-a-manual-process",
    "ok": true,
    "code": 200,
-   "ms": 329
+   "ms": 390
   },
   {
-   "url": "https://krunalkumar.dpdns.org/llms-full.txt",
-   "path": "/llms-full.txt",
+   "url": "https://krunalkumar.dpdns.org/blog/what-a-marriage-biodata-leaks",
+   "path": "/blog/what-a-marriage-biodata-leaks",
    "ok": true,
    "code": 200,
-   "ms": 313
+   "ms": 373
   },
   {
-   "url": "https://krunalkumar.dpdns.org/labs/url-inspector",
-   "path": "/labs/url-inspector",
+   "url": "https://krunalkumar.dpdns.org/project-planner",
+   "path": "/project-planner",
    "ok": true,
    "code": 200,
-   "ms": 288
+   "ms": 364
   },
   {
-   "url": "https://krunalkumar.dpdns.org/labs/saml-response",
-   "path": "/labs/saml-response",
+   "url": "https://krunalkumar.dpdns.org/blog/upi-fraud-how-the-money-actually-leaves",
+   "path": "/blog/upi-fraud-how-the-money-actually-leaves",
    "ok": true,
    "code": 200,
-   "ms": 275
+   "ms": 351
   }
  ],
  "sections": [
@@ -46,139 +46,139 @@
    "section": "labs",
    "total": 118,
    "ok": 118,
-   "median_ms": 145
+   "median_ms": 165
   },
   {
    "section": "games",
    "total": 92,
    "ok": 92,
-   "median_ms": 149
+   "median_ms": 95
   },
   {
    "section": "blog",
    "total": 60,
    "ok": 60,
-   "median_ms": 136
+   "median_ms": 146
   },
   {
    "section": "home",
    "total": 1,
    "ok": 1,
-   "median_ms": 196
+   "median_ms": 203
   },
   {
    "section": "about",
    "total": 1,
    "ok": 1,
-   "median_ms": 162
+   "median_ms": 97
   },
   {
    "section": "services",
    "total": 1,
    "ok": 1,
-   "median_ms": 175
+   "median_ms": 202
   },
   {
    "section": "project-planner",
    "total": 1,
    "ok": 1,
-   "median_ms": 155
+   "median_ms": 364
   },
   {
    "section": "projects",
    "total": 1,
    "ok": 1,
-   "median_ms": 160
+   "median_ms": 216
   },
   {
    "section": "research",
    "total": 1,
    "ok": 1,
-   "median_ms": 174
+   "median_ms": 217
   },
   {
    "section": "client-reviews",
    "total": 1,
    "ok": 1,
-   "median_ms": 148
+   "median_ms": 202
   },
   {
    "section": "internships",
    "total": 1,
    "ok": 1,
-   "median_ms": 148
+   "median_ms": 165
   },
   {
    "section": "contact",
    "total": 1,
    "ok": 1,
-   "median_ms": 132
+   "median_ms": 177
   },
   {
    "section": "verify",
    "total": 1,
    "ok": 1,
-   "median_ms": 153
+   "median_ms": 171
   },
   {
    "section": "privacy",
    "total": 1,
    "ok": 1,
-   "median_ms": 142
+   "median_ms": 170
   },
   {
    "section": "terms",
    "total": 1,
    "ok": 1,
-   "median_ms": 133
+   "median_ms": 157
   },
   {
    "section": "refund",
    "total": 1,
    "ok": 1,
-   "median_ms": 159
+   "median_ms": 133
   },
   {
    "section": "llms.txt",
    "total": 1,
    "ok": 1,
-   "median_ms": 134
+   "median_ms": 135
   },
   {
    "section": "llms-full.txt",
    "total": 1,
    "ok": 1,
-   "median_ms": 313
+   "median_ms": 91
   },
   {
    "section": "party",
    "total": 1,
    "ok": 1,
-   "median_ms": 159
+   "median_ms": 201
   },
   {
    "section": "glossary",
    "total": 1,
    "ok": 1,
-   "median_ms": 195
+   "median_ms": 87
   },
   {
    "section": "colophon",
    "total": 1,
    "ok": 1,
-   "median_ms": 77
+   "median_ms": 91
   },
   {
    "section": "changelog",
    "total": 1,
    "ok": 1,
-   "median_ms": 190
+   "median_ms": 123
   },
   {
    "section": "buddha",
    "total": 1,
    "ok": 1,
-   "median_ms": 110
+   "median_ms": 74
   }
  ]
 }
