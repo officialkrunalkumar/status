@@ -1,44 +1,44 @@
 {
- "updated": "2026-12-27T08:36:56+00:00",
+ "updated": "2026-12-28T12:39:52+00:00",
  "total": 290,
  "ok": 290,
  "failing": [],
- "median_ms": 127,
+ "median_ms": 130,
  "slowest": [
   {
-   "url": "https://krunalkumar.dpdns.org/blog/ai-driven-human-assisted",
-   "path": "/blog/ai-driven-human-assisted",
+   "url": "https://krunalkumar.dpdns.org/terms",
+   "path": "/terms",
    "ok": true,
    "code": 200,
-   "ms": 589
-  },
-  {
-   "url": "https://krunalkumar.dpdns.org/blog/the-real-cost-of-a-manual-process",
-   "path": "/blog/the-real-cost-of-a-manual-process",
-   "ok": true,
-   "code": 200,
-   "ms": 390
+   "ms": 505
   },
   {
    "url": "https://krunalkumar.dpdns.org/blog/what-a-marriage-biodata-leaks",
    "path": "/blog/what-a-marriage-biodata-leaks",
    "ok": true,
    "code": 200,
-   "ms": 373
+   "ms": 428
   },
   {
-   "url": "https://krunalkumar.dpdns.org/project-planner",
-   "path": "/project-planner",
+   "url": "https://krunalkumar.dpdns.org/blog/the-resume-builder-paywall-trick",
+   "path": "/blog/the-resume-builder-paywall-trick",
    "ok": true,
    "code": 200,
-   "ms": 364
+   "ms": 419
   },
   {
    "url": "https://krunalkumar.dpdns.org/blog/upi-fraud-how-the-money-actually-leaves",
    "path": "/blog/upi-fraud-how-the-money-actually-leaves",
    "ok": true,
    "code": 200,
-   "ms": 351
+   "ms": 399
+  },
+  {
+   "url": "https://krunalkumar.dpdns.org/blog/how-i-vibe-coded-my-website",
+   "path": "/blog/how-i-vibe-coded-my-website",
+   "ok": true,
+   "code": 200,
+   "ms": 387
   }
  ],
  "sections": [
@@ -46,139 +46,139 @@
    "section": "labs",
    "total": 118,
    "ok": 118,
-   "median_ms": 165
+   "median_ms": 130
   },
   {
    "section": "games",
    "total": 92,
    "ok": 92,
-   "median_ms": 95
+   "median_ms": 126
   },
   {
    "section": "blog",
    "total": 60,
    "ok": 60,
-   "median_ms": 146
+   "median_ms": 140
   },
   {
    "section": "home",
    "total": 1,
    "ok": 1,
-   "median_ms": 203
+   "median_ms": 120
   },
   {
    "section": "about",
    "total": 1,
    "ok": 1,
-   "median_ms": 97
+   "median_ms": 121
   },
   {
    "section": "services",
    "total": 1,
    "ok": 1,
-   "median_ms": 202
+   "median_ms": 123
   },
   {
    "section": "project-planner",
    "total": 1,
    "ok": 1,
-   "median_ms": 364
+   "median_ms": 198
   },
   {
    "section": "projects",
    "total": 1,
    "ok": 1,
-   "median_ms": 216
+   "median_ms": 118
   },
   {
    "section": "research",
    "total": 1,
    "ok": 1,
-   "median_ms": 217
+   "median_ms": 128
   },
   {
    "section": "client-reviews",
    "total": 1,
    "ok": 1,
-   "median_ms": 202
+   "median_ms": 206
   },
   {
    "section": "internships",
    "total": 1,
    "ok": 1,
-   "median_ms": 165
+   "median_ms": 201
   },
   {
    "section": "contact",
    "total": 1,
    "ok": 1,
-   "median_ms": 177
+   "median_ms": 188
   },
   {
    "section": "verify",
    "total": 1,
    "ok": 1,
-   "median_ms": 171
+   "median_ms": 264
   },
   {
    "section": "privacy",
    "total": 1,
    "ok": 1,
-   "median_ms": 170
+   "median_ms": 185
   },
   {
    "section": "terms",
    "total": 1,
    "ok": 1,
-   "median_ms": 157
+   "median_ms": 505
   },
   {
    "section": "refund",
    "total": 1,
    "ok": 1,
-   "median_ms": 133
+   "median_ms": 255
   },
   {
    "section": "llms.txt",
    "total": 1,
    "ok": 1,
-   "median_ms": 135
+   "median_ms": 248
   },
   {
    "section": "llms-full.txt",
    "total": 1,
    "ok": 1,
-   "median_ms": 91
+   "median_ms": 241
   },
   {
    "section": "party",
    "total": 1,
    "ok": 1,
-   "median_ms": 201
+   "median_ms": 120
   },
   {
    "section": "glossary",
    "total": 1,
    "ok": 1,
-   "median_ms": 87
+   "median_ms": 142
   },
   {
    "section": "colophon",
    "total": 1,
    "ok": 1,
-   "median_ms": 91
+   "median_ms": 122
   },
   {
    "section": "changelog",
    "total": 1,
    "ok": 1,
-   "median_ms": 123
+   "median_ms": 126
   },
   {
    "section": "buddha",
    "total": 1,
    "ok": 1,
-   "median_ms": 74
+   "median_ms": 110
   }
  ]
 }
